@@ -13,7 +13,7 @@ const HELLOWORK_LIVE_TEST_JOBS=[
       "アルバイト・パート"
     ],
     "hwNo": "39010-26070661",
-    "fetched": "2026/12/04",
+    "fetched": "2026/12/05",
     "received": "2026年12月4日",
     "deadline": "2027年2月28日",
     "sourceLabel": "ハローワーク公開求人・テスト表示",
@@ -36,7 +36,7 @@ const HELLOWORK_LIVE_TEST_JOBS=[
       "正社員"
     ],
     "hwNo": "34010-54955861",
-    "fetched": "2026/12/04",
+    "fetched": "2026/12/05",
     "received": "2026年12月4日",
     "deadline": "2027年2月28日",
     "sourceLabel": "ハローワーク公開求人・テスト表示",
@@ -59,7 +59,7 @@ const HELLOWORK_LIVE_TEST_JOBS=[
       "正社員"
     ],
     "hwNo": "13120-25633061",
-    "fetched": "2026/12/04",
+    "fetched": "2026/12/05",
     "received": "2026年12月4日",
     "deadline": "2027年2月28日",
     "sourceLabel": "ハローワーク公開求人・テスト表示",
